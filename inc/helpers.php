@@ -129,6 +129,12 @@ function mb_asset($path = '')
 {
     $base = rtrim((string) Helper::options()->themeUrl, '/');
 
+    // 只取路径部分，避免站点地址填的是 http 而页面跑在 https 时被浏览器当成混合内容拦掉
+    $parsed = parse_url($base);
+    if (!empty($parsed['path'])) {
+        $base = rtrim($parsed['path'], '/');
+    }
+
     return $path === '' ? $base : $base . '/' . ltrim((string) $path, '/');
 }
 

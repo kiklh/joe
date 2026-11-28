@@ -51,8 +51,8 @@ function mb_add_field($form, $type, $name, $label, $default = '', $desc = '', $o
  */
 function themeConfig($form)
 {
-    $themeUrl = rtrim((string) Helper::options()->themeUrl, '/');
-    $asset = $themeUrl . '/assets';
+    $themeUrl = mb_asset();
+    $asset = mb_asset('assets');
     $isConfigPage = isset($_SERVER['REQUEST_URI']) && strpos($_SERVER['REQUEST_URI'], 'options-theme') !== false;
 
     // 面板只在「设置外观」页面输出，避免启用主题时把 HTML 混进跳转响应
@@ -64,7 +64,7 @@ function themeConfig($form)
     <div class="mb-panel" data-mb-panel>
         <div class="mb-panel__intro">
             <div class="mb-panel__brand">
-                <img class="mb-panel__shot" src="<?php echo $themeUrl; ?>/screenshot.png" alt="墨白主题预览">
+                <img class="mb-panel__shot" src="<?php echo mb_asset('screenshot.png'); ?>" alt="墨白主题预览">
                 <div>
                     <h2>墨白 Mobai <span>v<?php echo MB_VERSION; ?></span></h2>
                     <p>为长文阅读而生的 Typecho 双栏主题。所有设置即时生效，留空则使用默认值。</p>
