@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f2e9"/>
+      <stop offset="1" stop-color="#e9e2d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#paper)"/>
+  <circle cx="100" cy="100" r="66" fill="none" stroke="#1f6f68" stroke-opacity=".22" stroke-width="2"/>
+  <circle cx="100" cy="100" r="52" fill="#221f1c"/>
+  <text x="100" y="122" text-anchor="middle" font-family="Songti SC, STSong, SimSun, serif" font-size="58" fill="#fbfaf7">墨</text>
+</svg>

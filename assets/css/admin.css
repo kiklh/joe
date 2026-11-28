@@ -1,0 +1,204 @@
+/* ==========================================================================
+   墨白 Mobai · 后台设置面板样式
+   ========================================================================== */
+
+.mb-panel {
+    margin-bottom: 18px;
+}
+
+.mb-panel__intro {
+    border: 1px solid #e3e6eb;
+    border-radius: 12px;
+    background: linear-gradient(180deg, #fbfcfd, #f4f6f8);
+    overflow: hidden;
+}
+
+.mb-panel__brand {
+    display: flex;
+    gap: 18px;
+    padding: 18px 20px;
+}
+
+.mb-panel__shot {
+    width: 132px;
+    height: 99px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #e0e4ea;
+    background: #fff;
+    flex: none;
+}
+
+.mb-panel__brand h2 {
+    margin: 2px 0 6px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2329;
+}
+
+.mb-panel__brand h2 span {
+    margin-left: 6px;
+    font-size: 11px;
+    font-weight: 400;
+    color: #8b93a1;
+    letter-spacing: .04em;
+}
+
+.mb-panel__brand p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #6b7280;
+}
+
+.mb-panel__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 10px;
+    font-size: 12.5px;
+}
+
+.mb-panel__links a {
+    color: #3d6fb4;
+    text-decoration: none;
+}
+
+.mb-panel__links a:hover {
+    text-decoration: underline;
+}
+
+.mb-panel__nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 10px 14px;
+    border-top: 1px solid #e8ebef;
+    background: #fff;
+}
+
+.mb-panel__nav button {
+    padding: 6px 12px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: #5a6270;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color .15s ease, color .15s ease;
+}
+
+.mb-panel__nav button:hover {
+    background: #f1f4f8;
+    color: #1f2329;
+}
+
+.mb-panel__nav button.is-active {
+    background: #1f2329;
+    color: #fff;
+}
+
+/* 分组标题 */
+.mb-group {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin: 26px 0 4px;
+    padding: 0 0 8px;
+    border-bottom: 1px solid #e8ebef;
+    list-style: none;
+}
+
+.mb-group:first-child {
+    margin-top: 6px;
+}
+
+.mb-group span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2329;
+    letter-spacing: .02em;
+}
+
+.mb-group small {
+    font-size: 12px;
+    color: #9aa2af;
+}
+
+/* 字段微调 */
+#typecho-theme-form .description {
+    line-height: 1.7;
+}
+
+.mb-color-picker {
+    width: 34px;
+    height: 30px;
+    padding: 2px;
+    margin-left: 8px;
+    border: 1px solid #dcdfe5;
+    border-radius: 6px;
+    background: #fff;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+/* 悬浮保存条 */
+.mb-savebar {
+    position: fixed;
+    right: 26px;
+    bottom: 26px;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px 10px 16px;
+    border-radius: 10px;
+    background: #fff;
+    border: 1px solid #e3e6eb;
+    box-shadow: 0 12px 30px -14px rgba(31, 35, 41, .35);
+    font-size: 12.5px;
+    color: #8b93a1;
+    opacity: 0;
+    transform: translateY(14px);
+    pointer-events: none;
+    transition: opacity .22s ease, transform .22s ease;
+}
+
+.mb-savebar.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.mb-savebar button {
+    border: 0;
+    border-radius: 7px;
+    padding: 7px 14px;
+    background: #3d6fb4;
+    color: #fff;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.mb-savebar button:hover {
+    background: #335d99;
+}
+
+@media (max-width: 780px) {
+    .mb-panel__brand {
+        flex-direction: column;
+    }
+
+    .mb-panel__shot {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 3;
+    }
+
+    .mb-savebar {
+        left: 16px;
+        right: 16px;
+        bottom: 16px;
+        justify-content: space-between;
+    }
+}
